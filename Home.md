@@ -11,7 +11,7 @@ First install the necessary packages for running the compilation
 ## Cloning the repository and Starting Compilation
 This can be scripted or run by hand.  If you know what you are doing (and if you are here we assume so) then you can either take this following script as is or extract the steps yourself.
 
-`git clone --recursive https://github.com/aros-development-team/AROS.git &
+`git clone --recursive https://github.com/ApolloTeam-dev/AROS.git &
 sleep 5
 cd AROS
 git clone --recursive https://github.com/aros-development-team/ports.git &
