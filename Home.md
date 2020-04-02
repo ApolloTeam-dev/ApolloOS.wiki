@@ -19,7 +19,7 @@ This can be scripted or run by hand.  If you know what you are doing (and if you
     wait $(jobs -p)
     make clean
     rm -rf bin
-    ./configure --target=amiga-m68k --with-optimization="-Os" --enable-ccache --with-serial-debug
+    ./configure --target=amiga-m68k --with-optimization="-Os" --enable-ccache --with-serial-debug --with-aros-prefs=classic --with-resolution=640x256x4
     make -j12
     make -j12 distfiles
     cat bin/amiga-m68k/gen/boot/aros-amiga-m68k-ext.bin bin/amiga-m68k/gen/boot/aros-amiga-m68k-rom.bin > aros.rom
