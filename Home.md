@@ -4,7 +4,7 @@ Apollo OS is an initiative by the Apollo Team to bring AROS into main stream M68
 <img src="https://github.com/ApolloTeam-dev/AROS/blob/master-new/apolloOS.jpg" width="200" />
 
 # Project Goals
-The aim of Apollo OS to provide a best-in-class AROS experience on the M68k Amiga's, with a focus on the Vampire accelerator boards and Computers.  AROS is cross platform, running on multiple architectures something it does well.  However, the M68k experience has been always somewhat disappointing with the default desktop environment being slow alsmost to the point of being unusable.  Apollo OS will focus on enhancing the AROS experience on M68k as well as Vampire powered Amigas so that AROS can be a real alternative on 68k Amigas.
+The aim of Apollo OS to provide a best-in-class AROS experience on the M68k Amiga's, with a focus on the Vampire accelerator boards and Computers.  AROS is cross platform, running on multiple architectures, something it does well.  However, the M68k experience has been always somewhat disappointing with the default desktop environment being slow, almost to the point of being unusable.  Apollo OS will focus on enhancing the AROS experience on M68k as well as Vampire powered Amigas.
 
 ![](http://www.apollo-core.com/gfx/v500v2.gif)
 
