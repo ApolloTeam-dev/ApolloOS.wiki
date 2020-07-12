@@ -1,5 +1,5 @@
 # Apollo OS
-Apollo OS is an initiative by the Apollo Team to bring AROS into main stream M68k use, while enabling Vampire users to take full advantage of the extended hardware that powers their Amiga.  AROS itself is already a great operating system and provides many modern features which on traditional OS3 base offerings require much work to setup and configure.  Apollo OS can provide a feature rich authentic Amiga experience encompassing everything that was great about the Amiga, from the first boot.
+Apollo OS is an initiative by the Apollo Team to bring AROS into main stream M68k use, while enabling Vampire users to take full advantage of the extended hardware that powers their Amiga.  AROS itself is already a great operating system and provides many modern features which on more traditional OS3 operating systems would require much work to setup and configure.  Apollo OS can provide a feature rich authentic Amiga experience encompassing everything that was great about the Amiga, from the first boot.
 
 <img src="https://github.com/ApolloTeam-dev/AROS/blob/master-new/apolloOS.jpg" width="200" />
 
