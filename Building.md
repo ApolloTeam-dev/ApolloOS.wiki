@@ -11,20 +11,17 @@ First install the necessary packages for running the compilation
 ## Cloning the repository and Starting Compilation
 This can be scripted or run by hand.  If you know what you are doing (and if you are here we assume so) then you can either take this following script as is or extract the steps yourself.
 
-    git clone --recursive https://github.com/ApolloTeam-dev/AROS.git &
-    sleep 5
-    cd AROS
-    git clone --recursive https://github.com/aros-development-team/ports.git &
-    git clone --recursive https://github.com/aros-development-team/contrib.git &
-    wait $(jobs -p)
+```
+    git clone --recursive https://github.com/ApolloTeam-dev/AROS.git -b master-new ApolloAROS_Master
+    cd ApolloAROS_Master
     make clean
     rm -rf bin
-    ./configure --target=amiga-m68k --with-optimization="-Os" --enable-ccache --with-serial-debug --with-aros-prefs=classic --with-resolution=640x256x4
+    ./configure --target=amiga-m68k --with-optimization="-Os" --enable-ccache --with-aros-prefs=classic --with-cpu=68020 --with-resolution=640x256x4
     make -j12
     make -j12 distfiles
     cat bin/amiga-m68k/gen/boot/aros-amiga-m68k-ext.bin bin/amiga-m68k/gen/boot/aros-amiga-m68k-rom.bin > aros.rom
-
+```
 This should result in a new aros.rom file in the AROS directory.
 
-## Making changes and commiting them to Master
+## Making changes and committing them to Master
 When making a bigfix or any other type of change, you should first create a branch for this change with the name "feature_" or "bugfix_" at the beginning.  Only a single feature/bugfix/enhancement should be added into this branch.  This feature/bugfix branch should be based of master.  Once development is completed and testing is successfully, it can be merged into master for final testing along side the other changes.  If all works well, this branch can be submitted to the main AROS project as a pull request.
