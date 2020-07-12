@@ -1,1 +1,1 @@
-Vampire Accelerators - Makeing Amiga Great Again!
+Vampire Accelerators - Making Amiga Great Again!
