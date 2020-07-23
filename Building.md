@@ -23,5 +23,18 @@ This can be scripted or run by hand.  If you know what you are doing (and if you
 ```
 This should result in a new aros.rom file in the AROS directory.
 
+## Faster Compilation of Small Changes
+Holy Cow!  Compiling AROS takes a really long time!  Yes, you are building an operating system and it does take time.  This is annoying if you want to test a small change.  Thankfully you don't need to compile everything.  If you are making changes to a single component, there is a make target for compiling just that component.  This is only possible once you have successfully compiled AROS once.  In the case of compiling the sagagfx driver, you can issue the command
+
+```
+make hidd-m68k-sagagfx
+```
+This will be faster than building everything.  But it can be faster still with this command:
+
+```
+make hidd-m68k-sagagfx-quick
+```
+
+
 ## Making changes and committing them to Master
 When making a bigfix or any other type of change, you should first create a branch for this change with the name "feature_" or "bugfix_" at the beginning.  Only a single feature/bugfix/enhancement should be added into this branch.  This feature/bugfix branch should be based of master.  Once development is completed and testing is successfully, it can be merged into master for final testing along side the other changes.  If all works well, this branch can be submitted to the main AROS project as a pull request.
