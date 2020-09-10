@@ -19,10 +19,11 @@ git clone --recursive https://github.com/ApolloTeam-dev/AROS.git -b master-new A
 There is a script for building a clean image and rom in the root of the repository.
 
 ```
-./rebuild_rom.sh
+./rebuild_all.sh
 ```
+If you want to build for WinUAE or a non-vampire platform append "--with-nonvampire-support".  This will add additional code for running on nonvampire machines.
 
-This should result in a new aros.rom file in the AROS directory.
+This should result in a new aros.rom file in the ApolloOS_Master directory and a runnable boot directory in ApolloOS_Master/bin/amiga-m68k/AROS.HUNK.
 
 If you are testing small changes and wish to build the changes to the rom, you can run the script:
 
