@@ -50,9 +50,12 @@ make hidd-m68k-sagagfx-quick
 ```
 
 ## Building Your Own Mini AROS Distribution
-Once compilation is complete, you have all the files needed except for "vcontrol" which can be found in the (SAGA Driver)[https://wiki.apollo-accelerators.com/doku.php/saga:updates].  The base OS is built in the directory bin/amiga-m68k/AROS.  You need to tweak the startup-sequence to make this boot on a vampire.  The steps are:
+The new-master branch now contains all the necessary steps to build a complete AROS distribution.  Simply copy bin/amiga-m68k/AROS.HUNK onto a CF Card.  Then boot from this.
 
-1. Edit bin/amiga-m68k/AROS/S/Startup-Sequence.  Replace the line 
+### The VControl Way of Booting
+If you prefer to use vcontrol, then follow the old steps as follows.  Once compilation is complete, you have all the files needed except for "vcontrol" which can be found in the (SAGA Driver)[https://wiki.apollo-accelerators.com/doku.php/saga:updates].  The base OS is built in the directory bin/amiga-m68k/AROS.HUNK.  You need to tweak the startup-sequence to make this boot on a vampire.  The steps are:
+
+1. Edit bin/amiga-m68k/AROS.HUNK/S/Startup-Sequence.  Replace the line 
 ```
 boot/amiga/AROSBootstrap ROM boot/amiga/aros.hunk.gz
 ```
@@ -60,8 +63,8 @@ with
 ```
 vcontrol mr=boot/amiga/aros.rom
 ```
-2. Copy vcontrol into bin/amiga-m68k/AROS/C/
-3. Copy this content into an Amiga formated partition on a CF Card or hard drive.  This will require the use of UAE to mount the directory bin/amiga-m68k/AROS inside a virtual amiga.  You will need to configure your destination media in UAE as well so you can format it and copy the contents of bin/amiga-m68k/AROS there.  Make sure you mark the destination partition as bootable.
+2. Copy vcontrol into bin/amiga-m68k/AROS.HUNK/C/
+3. Copy this content into an Amiga formated partition on a CF Card or hard drive.  This will require the use of UAE to mount the directory bin/amiga-m68k/AROS.HUNK inside a virtual amiga.  You will need to configure your destination media in UAE as well so you can format it and copy the contents of bin/amiga-m68k/AROS.HUNK there.  Make sure you mark the destination partition as bootable.
 
 On first boot, the startup-sequence should map the aros.rom into memory and reboot the amiga.  On second boot, AROS should start booting.
 
