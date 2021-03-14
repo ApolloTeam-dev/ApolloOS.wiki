@@ -12,7 +12,7 @@ First install the necessary packages for running the compilation
 The first step is to clone the repository.  This is done with the command:
 
 ```
-git clone --recursive https://github.com/ApolloTeam-dev/AROS.git -b master-new ApolloOS_Master
+git clone --recursive https://github.com/ApolloTeam-dev/AROS.git -b master ApolloOS_Master
 ```
 
 
