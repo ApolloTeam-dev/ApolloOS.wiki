@@ -68,6 +68,11 @@ vcontrol mr=boot/amiga/aros.rom
 
 On first boot, the startup-sequence should map the aros.rom into memory and reboot the amiga.  On second boot, AROS should start booting.
 
+## Building on Docker ##
+The awesome George Sokianos has put together the means to compile ApolloOS within a docker.  If this interests you, check out the guide here:
+
+https://github.com/walkero-gr/dde4aros#build-apolloos-for-vampire
+
 
 ## Making changes and committing them to Master
 When making a bigfix or any other type of change, you should first create a branch for this change with the name "feature_" or "bugfix_" at the beginning.  Only a single feature/bugfix/enhancement should be added into this branch.  This feature/bugfix branch should be based of master.  Once development is completed and testing is successfully, it can be merged into master for final testing along side the other changes.  If all works well, this branch can be submitted to the main AROS project as a pull request.
