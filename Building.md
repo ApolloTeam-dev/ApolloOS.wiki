@@ -6,7 +6,7 @@ This guide will focus on debian based systems such as Ubuntu or Linux Mint.  Per
 
 First install the necessary packages for running the compilation
 
-`sudo apt-get install git-core gcc g++ make cmake gawk bison flex bzip2 netpbm autoconf automake libx11-dev libxext-dev libc6-dev liblzo2-dev libxxf86vm-dev libpng-dev libsdl1.2-dev byacc python-mako libxcursor-dev gcc-multilib libxxf86vm1:i386`
+`sudo apt-get install git-core gcc g++ make cmake gawk bison flex bzip2 netpbm autoconf automake libx11-dev libxext-dev libc6-dev liblzo2-dev libxxf86vm-dev libpng-dev libsdl1.2-dev byacc python-mako genisoimage libxcursor-dev gcc-multilib libxxf86vm1:i386`
 
 ## Cloning the repository and Starting Compilation
 The first step is to clone the repository.  This is done with the command:
